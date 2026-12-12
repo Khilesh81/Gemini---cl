@@ -1,0 +1,274 @@
+.main {
+  flex: 1;
+  min-height: 100vh;
+  padding-bottom: 15vh;
+  position: relative;
+  background-color: #1b1c1d;
+}
+
+.main .nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 22px;
+  padding: 11px 20px;
+  color: #c0c3c1;
+}
+
+.main .nav .first{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.main .nav .version {
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  background-color: #282a2c;
+  border-radius: 34px;
+  height: 24px;
+  justify-content: center;
+  margin-left: -4px;
+  padding-left: 8px;
+  width: 103px;
+  cursor: pointer;
+}
+
+.main .nav .version:hover{
+  background-color: #3d3f42;
+}
+
+.main .nav .second{
+  display: flex;
+  flex-direction: row;
+  cursor: pointer;
+  height: 38px;
+  justify-content: center;
+  gap: 19px;
+}
+
+.main .nav .upgrade{
+  background-color: #3d3f42;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    padding: 6px 23px;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.main .nav .second .upgrade img{
+  width: 16px;
+}
+
+.main .nav img {
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.main-container{
+  max-width: 900px;
+  margin: auto;
+  color: #c4c7c5;
+}
+
+.main .greet{
+  margin: 50px 0px;
+  font-size: 56px;
+  font-weight: 500;
+  color: #c4c7c5;
+  padding: 20px;
+}
+
+.main .greet span{
+  background: -webkit-linear-gradient(16deg, #4b90ff,#ff5546);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.main .cards{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px,1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.main .card{
+  height: 200px;
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  position: relative;
+  background-color: #282a2c;
+}
+
+.main .card img{
+  width: 35px;
+  padding: 5px;
+  position: absolute;
+  border-radius: 20px;
+  bottom: 10px;
+  right: 10px;
+  filter: invert(1);
+}
+
+.main .card p{
+  font-size: 17px;
+}
+
+.main .card:hover{
+  background-color: rgb(68, 70, 71);
+}
+
+.main-bottom{
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  max-width: 900px;
+  padding: 0px 20px;
+  margin: auto;
+}
+
+.search-box{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 10px 20px;
+  border-radius: 50px;
+  background-color: #3a4148;
+}
+
+.search-box img{
+  width: 24px;
+  cursor: pointer;
+  filter: invert(1);
+}
+
+.search-box input{
+  flex: 1;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  color: #c4c7c5;
+  font-size: 18px;
+  padding: 8px;
+}
+
+.search-box div{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.main .bottom-info{
+  font-size: 13px;
+  margin: 15px auto;
+  font-weight: 300;
+  text-align: center;
+}
+
+.result{
+  padding: 0px 5%;
+  max-height: 70vh;
+  overflow-y: scroll;
+}
+
+.result::-webkit-scrollbar{
+  display: none;
+}
+
+.result-title{
+  display: flex;
+  margin: 40px 0px;
+  gap: 20px;
+  align-items: center;
+}
+
+.result img{
+  width: 40px;
+  border-radius: 50%;
+}
+
+.result-data{
+  display: flex;
+  align-items: start;
+  gap: 20px;
+}
+
+.loader{
+  width: 100%;
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.loader hr{
+  border-radius: 4px;
+  border: none;
+  background-color: #f6f7f8;
+  background: linear-gradient(to right,#9ed7ff,#ffffff,#9ed7ff);
+  background-size: 800px 50px;
+  height: 20px; 
+  animation: loader 3s infinite linear;
+}
+
+@keyframes loader {
+  0%{
+    background-position: -800px 0px;
+  }
+  100%{
+    background-position: 800px 0px;
+  }
+}
+
+.result-data p{
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+.format {
+  white-space: pre-wrap;          /* Tailwind: whitespace-pre-wrap */
+  color: #d1d5db;                 /* Tailwind: text-gray-300 */
+  font-family: 'Helvetica', 'Arial', sans-serif; /* Tailwind: font-sans */
+  font-size: 1rem;                /* Tailwind: text-base */
+  line-height: 1.625;             /* Tailwind: leading-relaxed */
+}
+
+
+@media (max-width: 600px) {
+  .main .greet{
+    font-size: 36px;
+    margin: 30px 0px;
+    text-align: center;
+  } 
+
+  .main-bottom input{
+    flex: none;
+    width: 150px;
+  }
+
+  .main-bottom img{
+    width: 20px;
+  }
+
+  .search-box{
+    padding: 5px 10px;
+  }
+
+  .search-box div{
+    gap: 10px;
+  }
+
+  .main .cards{
+    grid-template-columns: repeat(auto-fill, minmax(140px,1fr));
+  }
+
+}
+
