@@ -6,7 +6,7 @@ import {
 } from "@google/generative-ai";
 
 const MODEL_NAME = "gemini-2.0-flash";
-const API_KEY = "AIzaSyAi-Y_bvX7UMTFUfu3kZo2IoGJq_mRFVHo"; // Replace with your actual API key
+const API_KEY = "My gemini api key"; // Replace with your actual API key
 
 async function runChat(prompt) {
   try {
