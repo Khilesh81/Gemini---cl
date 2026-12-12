@@ -6,7 +6,7 @@ const GeminiFileUpload = ({ setResultFile, setLoadingFile }) => {
   const [file, setFile] = useState(null);
   const [error, setError] = useState("");
 
-  const GEMINI_API_KEY = "AIzaSyAi-Y_bvX7UMTFUfu3kZo2IoGJq_mRFVHo";
+  const GEMINI_API_KEY = "MY Gemini API key";
   const MODEL = "gemini-2.5-flash";
   const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
 
